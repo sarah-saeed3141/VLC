@@ -1,0 +1,7 @@
+reset; 
+options solver cplex; 
+model VLC.mod; 
+data VLC.dat 
+solve; 
+display _total_solve_time;
+#display OA;
